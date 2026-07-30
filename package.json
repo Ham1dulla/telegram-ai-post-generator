@@ -1,0 +1,30 @@
+{
+  "name": "telegram-ai-post-generator",
+  "version": "1.0.0",
+  "description": "Telegram AI Post Generator - AI-powered Telegram posts using Groq API",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node index.js",
+    "bot": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^13.0.2",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "grammy": "^1.33.0",
+    "node-cron": "^4.6.0",
+    "openai": "^4.80.0"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "ai",
+    "post-generator",
+    "grammy",
+    "groq"
+  ],
+  "author": "",
+  "license": "MIT"
+}

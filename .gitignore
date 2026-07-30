@@ -1,0 +1,19 @@
+node_modules/
+.env
+.env.local
+.env.*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Ma'lumotlar bazasi
+*.db
+*.sqlite
+*.sqlite3
+
+# Telegram sample data
+telegram_post.json
+
+# OS fayllar
+.DS_Store
+Thumbs.db
