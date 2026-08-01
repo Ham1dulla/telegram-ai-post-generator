@@ -5,9 +5,10 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "start": "node index.js",
-    "bot": "node index.js",
-    "dev": "node --watch index.js"
+    "start": "node src/index.js",
+    "bot": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "start:legacy": "node index.js"
   },
   "dependencies": {
     "better-sqlite3": "^13.0.2",
